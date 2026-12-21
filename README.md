@@ -87,6 +87,8 @@
 
 ## 怎么用
 
+如果还没在本地配置 Skill 运行环境，也可以先[在浏览器里直接运行剧本锻造](https://socialistic.ai/zh/skill/script-forging-687b0c?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)，粘贴故事原文或上传文档后按各检查点逐步推进。
+
 ### 最偷懒的方式
 
 ```
